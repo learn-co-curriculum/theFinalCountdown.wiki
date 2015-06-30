@@ -13,10 +13,12 @@
 @end
 ```
 
-* Create four properties in our ``FISTimer`` class as such.  One being of type ``NSTimeInterval`` called timeRemaining.  ``NSTimeInterval`` is **used to specify a time interval, in seconds.**
- Another property will be of type id which conforms to the ``FISTimerProtocol`` protocol which will we refer to as the delegate.
- Create another property of type ``NSTimer``.  **You use the ``NSTimer`` class to create timer objects or, more simply, timers. A timer waits until a certain time interval has elapsed and then fires, sending a specified message to a target object. For example, you could create an ``NSTimer`` object that sends a message to a window, telling it to update itself after a certain time interval.**
- Lastly, there is a ``BOOL`` property.
+* Create four properties in our ``FISTimer`` class as such.   
+-One being of type ``NSTimeInterval`` called timeRemaining.  ``NSTimeInterval`` is **used to specify a time interval, in seconds.**   
+-Another property will be of type id which conforms to the ``FISTimerProtocol`` protocol which will we refer to as the delegate.   
+-Create another property of type ``NSTimer``.  **You use the ``NSTimer`` class to create timer objects or, more simply, timers. A timer waits until a certain time interval has elapsed and then fires, sending a specified message to a target object. For example, you could create an ``NSTimer`` object that sends a message to a window, telling it to update itself after a certain time interval.**   
+-Lastly, there is a ``BOOL`` property.
+
 ```obj-c
 @property (nonatomic) NSTimeInterval timeRemaining;
 @property (nonatomic, weak) id<FISTimerProtocol> delegate;
