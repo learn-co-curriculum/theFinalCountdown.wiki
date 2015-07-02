@@ -1,6 +1,12 @@
 ##Lab Review
 
-### In creating the ``FISTimer`` object class (per the instructions, it states "Your timer should be it's own class.")
+
+* First, connect the various view's to the viewcontroller.  
+-Add property/action to the buttons.
+
+
+(These FISTimer notes are not complete! 7/1/15, finish them)
+### In creating the ``FISTimer`` object class (per the instructions, it states "Your timer should be its own class.")
 * Create the ``FISTimerProtocol`` which must conform to the ``<NSObject>`` protocol.  It will have one ``@required`` method to be implemented.  It will look like this (this can be placed in the ``FISTimer.h`` file, above the ``@interface`` section for the ``FISTimer`` class.
 
 ```obj-c
