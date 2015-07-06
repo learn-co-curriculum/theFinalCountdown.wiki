@@ -20,33 +20,37 @@
 * Practice this using the size class, but these are the only options in changing the position: https://developer.apple.com/library/ios/recipes/xcode_help-IB_adaptive_sizes/chapters/ChangeViewPosition.html#//apple_ref/doc/uid/TP40014436-CH9-SW1  
 * COMMAND + DELETE in highglintg certain views in the summary tab - A runtime object for an uninstalled constraint is still created. However, it is not included in the view hierarchy.  <— per apple docs, by doing this on all our views then we only want the label to appear in the center of the screen.  Also - if we want a new center x and Y, DISABLE just the x and y constrains that came over from the label before and ADD two new constrains for x and y in this particular view
 
-**DATE PICKER
-Trailing —> Superview.trailing [0 const, 1 multiplier]
-Leading —> Superview.leading [0 const, 1 multiplier]
+##CONSTRAINTS TO USE
+
+``DATE PICKER``  
+Trailing —> Superview.trailing [0 const, 1 multiplier]  
+Leading —> Superview.leading [0 const, 1 multiplier]  
 Top —> Top LayoutGuid.Bottom [0 const, 1 multiplier]
 
-**TIME LABEL
-Center Y —> Superview.Center Y [0 const, 0.6 multiplier]
-FOR LANDSAPE: Center Y —> Superview.Centre Y [0 const, 1.0 multiplier]
-
-Center X —> Superview.CenterX [ 0 const, 1 multiplier]
+``TIME LABEL``  
+Center Y —> Superview.Center Y [0 const, 0.6 multiplier]  
+FOR LANDSAPE: Center Y —> Superview.Centre Y [0 const, 1.0 multiplier]  
+  
+Center X —> Superview.CenterX [ 0 const, 1 multiplier]  
 FOR LANDSCAPE: it remains the same ^^
 
-**LOWER GRAY VIEW
-Trailing —> Superview.trailing [ 0 const, 1 multiplier]
-Leading —> Superview.leading [0 const, 1 multiplier]
-Height —> Superview.height [0 const, 0.5 multiplier]
+``LOWER GRAY VIEW``  
+Trailing —> Superview.trailing [ 0 const, 1 multiplier]  
+Leading —> Superview.leading [0 const, 1 multiplier]  
+Height —> Superview.height [0 const, 0.5 multiplier]  
 Bottom —> Bottom Layout Guid.Top [0 const, 1 multiplier]
 
-**START BUTTON IN LOWER GRAY VIEW
-Center X —> Lower View.center X [ 0 const, 0.5 multipler]
+``START BUTTON IN LOWER GRAY VIEW``  
+Center X —> Lower View.center X [ 0 const, 0.5 multipler]  
 Center Y —> Lower View.center Y [ 0 const, 1 multiplier]
 
-**PAUSE BUTTON IN LOWER GRAY VIEW
-Center X —> Lower View.Center X [0 const, 1.5 multipler]
-Center Y —> Lower View.Center Y [0 const, 1 multipler]
+``PAUSE BUTTON IN LOWER GRAY VIEW``  
+Center X —> Lower View.Center X [0 const, 1.5 multipler]  
+Center Y —> Lower View.Center Y [0 const, 1 multipler]  
+  
+Regarding autolayout and date picker  
 
-Regarding autolayout and date picker - https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/UIKitUICatalog/UIDatePicker.html#//apple_ref/doc/uid/TP40012857-UIDatePicker
+https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/UIKitUICatalog/UIDatePicker.html#//apple_ref/doc/uid/TP40012857-UIDatePicker
 
 
 
