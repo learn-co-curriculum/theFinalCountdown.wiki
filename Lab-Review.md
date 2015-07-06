@@ -1,11 +1,56 @@
 ##Lab Review
 
+### Creating constraints using ``Autolayout/size classes`` in Interface Builder.
 
-* First, connect the various view's to the viewcontroller.  
--Add property/action to the buttons.
+* Go to storyboard, turn on size classes, fix the inferred size of the phone so we get somewhat of a feel of what we’re working with  
+* Move stuff around to make it look somewhat of where it should end up (starting with just ``UIDatePicker`` (constrain that) then add in Time ``Label``, then lower ``View`` which serves as the grey lower half, start ``button``, and lastly the pause ``button``. 
+* Show various ways of setting constraints, show them my favorite in the “Documents Outline”, where you can click and drag to the various views in that listing, setting up multiple ones at the same time    
+* Date Picker has intrinsic size, height being 162 (we will NOT attempt to make constraints to conflict with that, we will pin the top, leading and trailing of view it’s in and work from that). See this [LINK](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/UIKitUICatalog/UIDatePicker.html#//apple_ref/doc/uid/TP40012857-UIDatePicker) for working with Autolayout and ``UIDatePicker``'s    * Using the TAI FIGHTER HERE WORKS!  Uncheck constrain to Margins.  Run it, constantly be running. Show them how this works.. Show another way they could to this using the Document Outline.  
+* Drag a new label onto the view, Center the X and Center the Y to the superview - see below.  
+* Constantly be running!  
+* Setup the lower ``view`` to be gray and cover half the superview screen (see below for constraints)  
+* Regarding the start ``button`` and pause ``button``, set their constraints using Center X and Center Y to the grey view.  
+* SIZE to fit content is Command + “=“ Good at fixing label size/button size  
+* Setup label to be hidden in IB  
+* Drag over the properties of EVERYTHING in the view, as well as two IBActions for the Start and Pause button.  
+* Run and run often.  Run after NSLogging within the buttons to make sure everything is hooked up and working!  
+* do a quick review of the UIView animationwithduration they just learned in animation the alpha down to 0 of the date picker when they hit start, and bring the alpha back to 1.0 when they hit pause.
+
+##Size Class for Horizontal
+* Practice this using the size class, but these are the only options in changing the position: https://developer.apple.com/library/ios/recipes/xcode_help-IB_adaptive_sizes/chapters/ChangeViewPosition.html#//apple_ref/doc/uid/TP40014436-CH9-SW1  
+* COMMAND + DELETE in highglintg certain views in the summary tab - A runtime object for an uninstalled constraint is still created. However, it is not included in the view hierarchy.  <— per apple docs, by doing this on all our views then we only want the label to appear in the center of the screen.  Also - if we want a new center x and Y, DISABLE just the x and y constrains that came over from the label before and ADD two new constrains for x and y in this particular view
+
+**DATE PICKER
+Trailing —> Superview.trailing [0 const, 1 multiplier]
+Leading —> Superview.leading [0 const, 1 multiplier]
+Top —> Top LayoutGuid.Bottom [0 const, 1 multiplier]
+
+**TIME LABEL
+Center Y —> Superview.Center Y [0 const, 0.6 multiplier]
+FOR LANDSAPE: Center Y —> Superview.Centre Y [0 const, 1.0 multiplier]
+
+Center X —> Superview.CenterX [ 0 const, 1 multiplier]
+FOR LANDSCAPE: it remains the same ^^
+
+**LOWER GRAY VIEW
+Trailing —> Superview.trailing [ 0 const, 1 multiplier]
+Leading —> Superview.leading [0 const, 1 multiplier]
+Height —> Superview.height [0 const, 0.5 multiplier]
+Bottom —> Bottom Layout Guid.Top [0 const, 1 multiplier]
+
+**START BUTTON IN LOWER GRAY VIEW
+Center X —> Lower View.center X [ 0 const, 0.5 multipler]
+Center Y —> Lower View.center Y [ 0 const, 1 multiplier]
+
+**PAUSE BUTTON IN LOWER GRAY VIEW
+Center X —> Lower View.Center X [0 const, 1.5 multipler]
+Center Y —> Lower View.Center Y [0 const, 1 multipler]
+
+Regarding autolayout and date picker - https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/UIKitUICatalog/UIDatePicker.html#//apple_ref/doc/uid/TP40012857-UIDatePicker
 
 
-(These FISTimer notes are not complete! 7/1/15, finish them)
+
+
 ### In creating the ``FISTimer`` object class (per the instructions, it states "Your timer should be its own class.")
 * Create the ``FISTimerProtocol`` which must conform to the ``<NSObject>`` protocol.  It will have one ``@required`` method to be implemented.  It will look like this (this can be placed in the ``FISTimer.h`` file, above the ``@interface`` section for the ``FISTimer`` class.
 
