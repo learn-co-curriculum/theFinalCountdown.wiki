@@ -24,7 +24,7 @@
 -Another property will be of type id which conforms to the ``FISTimerProtocol`` protocol which will we refer to as the delegate.   
 -Create another property of type ``NSTimer``.  You use the ``NSTimer`` class to create timer objects or, more simply, timers. A timer waits until a certain time interval has elapsed and then fires, sending a specified message to a target object. For example, you could create an ``NSTimer`` object that sends a message to a window, telling it to update itself after a certain time interval.   
 -Lastly, there is a ``BOOL`` property.   
-**THINGS TO NOTE:** The ``NSTimer`` & ``BOOL`` properties are readonly in the **.h** file and are set to readwrite in the **.m** file.  We are adding another ``NSTimeInterval`` property called lastTime in the **.m** file.
+**THINGS TO NOTE:** The ``NSTimer`` & ``BOOL`` properties are readonly in the **.h** file and are set to readwrite in the **.m** file.
 
 **.h file properties:**
 ```obj-c
