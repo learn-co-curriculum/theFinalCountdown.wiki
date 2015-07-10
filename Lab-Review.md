@@ -2,7 +2,7 @@
 
 ### Creating constraints using ``Autolayout/size classes`` in Interface Builder.  
 
-[-- 7/10/15 Follow up notes to review for iOS-0615 class.  SLOW DOWN!  Be more methodical with what you're reviewing.  Ask WHY?.  Let them try to answer the why relating to auto layout.  Also, set the timer label to be centered to the UIDatePicker (did not do that in the review).  Don't be afraid of a long review, if it's > an hour - have them take a break and then carry on.  In coming to the part regarding the SELECTOR, either go hard at it and go into detail what is going on there or don't (don't half-ass it). --]
+[-- 7/10/15 Follow up notes from the iOS-0615 review.  SLOW DOWN!  Be more methodical with what you're reviewing.  Ask WHY?.  Let them try to answer the why relating to auto layout.  Also, set the timer label to be centered to the UIDatePicker (did not do that in the review).  Don't be afraid of a long review, if it's > an hour - have them take a break and then carry on.  In coming to the part regarding the SELECTOR, either go hard at it and go into detail what is going on there or don't (don't half-ass it). --]
 
 * Go to storyboard, turn on size classes, fix the inferred size of the phone so we get somewhat of a feel of what we’re working with  
 * Move stuff around to make it look somewhat of where it should end up (starting with just ``UIDatePicker`` (constrain that) then add in Time ``Label``, then lower ``View`` which serves as the grey lower half, start ``button``, and lastly the pause ``button``. 
